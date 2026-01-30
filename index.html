@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GF Solutions - Sistema CRM con IA</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Pantalla de Carga -->
+    <div id="loading-screen" class="loading-screen active">
+        <div class="loading-content">
+            <div class="impaqto-logo">
+                <div class="logo-box">
+                    <span class="logo-text">IMPA<br>QTO</span>
+                </div>
+            </div>
+            <div class="loading-bar">
+                <div class="loading-progress"></div>
+            </div>
+            
+        </div>
+    </div>
+
+    <!-- Navegación Sticky -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">GF Solutions</div>
+            <ul class="nav-menu">
+                <li><a href="#hero">Inicio</a></li>
+                <li><a href="#bot-demo">Bot WhatsApp</a></li>
+                <li><a href="#ml-demo">Machine Learning</a></li>
+                <li><a href="#scheduling-demo">Agendamiento</a></li>
+                <li><a href="#learning-demo">Aprendizaje IA</a></li>
+                <li><a href="#crm-demo">CRM Dashboard</a></li>
+                <li><a href="#pricing">Inversión</a></li>
+                <li><a href="#contact">Contacto</a></li>
+            </ul>
+            <button id="theme-toggle" class="theme-toggle">
+                <span class="theme-icon">◐</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">GF Solutions</div>
+            <h1 class="hero-title">
+                Sistema CRM con<br>
+                <span class="gradient-text">Inteligencia Artificial</span><br>
+                para WhatsApp
+            </h1>
+            <p class="hero-subtitle">
+                Automatiza tu atención, clasifica leads inteligentemente y<br>
+                multiplica tus conversiones con Machine Learning
+            </p>
+            <div class="hero-cta">
+                <button class="btn-primary" onclick="document.getElementById('bot-demo').scrollIntoView({behavior: 'smooth'})">
+                    Ver Demo Interactiva
+                </button>
+                <button class="btn-secondary" onclick="document.getElementById('pricing').scrollIntoView({behavior: 'smooth'})">
+                    Ver Inversión
+                </button>
+            </div>
+            <div class="hero-stats">
+                <div class="stat">
+                    <div class="stat-number" data-target="95">0</div>
+                    <div class="stat-label">% Respuesta Automática</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-target="3">0</div>
+                    <div class="stat-label">x Más Conversiones</div>
+                </div>
+                <div class="stat">
+                    <div class="stat-number" data-target="24">0</div>
+                    <div class="stat-label">/7 Disponibilidad</div>
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>Scroll para explorar</span>
+            <div class="scroll-arrow">↓</div>
+        </div>
+    </section>
+
+    <!-- Bot de WhatsApp Demo -->
+    <section id="bot-demo" class="section bot-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Módulo 1</span>
+                <h2 class="section-title">Bot de WhatsApp Inteligente</h2>
+                <p class="section-description">
+                    Sistema automatizado que atiende a tus clientes 24/7,<br>
+                    comprende sus necesidades y deriva conversaciones importantes
+                </p>
+            </div>
+            
+            <div class="demo-grid">
+                <div class="demo-content">
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="whatsapp-header">
+                                <div class="back-arrow">←</div>
+                                <div class="contact-info">
+                                    <div class="contact-name">GF Solutions Bot</div>
+                                    <div class="contact-status">en línea</div>
+                                </div>
+                            </div>
+                            <div class="chat-container" id="chat-container">
+                                <!-- Los mensajes se generarán dinámicamente -->
+                            </div>
+                        </div>
+                        <div class="power-button"></div>
+                    </div>
+                </div>
+                
+                <div class="demo-explanation">
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Respuestas Automáticas</h4>
+                                <p>Atiende consultas instantáneamente sin intervención humana</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Detección de Intención</h4>
+                                <p>Comprende qué busca el cliente usando IA</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Derivación Inteligente</h4>
+                                <p>Transfiere a vendedores cuando detecta oportunidad real</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon">✓</div>
+                            <div class="feature-text">
+                                <h4>Registro Completo</h4>
+                                <p>Guarda todas las conversaciones en el CRM automáticamente</p>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn-demo" id="restart-chat">
+                        Ver Otro Ejemplo
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Machine Learning Demo -->
+    <section id="ml-demo" class="section ml-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Módulo 2</span>
+                <h2 class="section-title">Clasificación con Machine Learning</h2>
+                <p class="section-description">
+                    Algoritmo de IA que analiza y clasifica automáticamente cada lead<br>
+                    según su probabilidad de compra
+                </p>
+            </div>
+
+            <div class="ml-demo-container">
+                <div class="leads-input">
+                    <h3>Nuevos Leads Entrando</h3>
+                    <div class="lead-queue" id="lead-queue">
+                        <!-- Se llenarán dinámicamente -->
+                    </div>
+                </div>
+
+                <div class="ml-processor">
+                    <div class="processor-icon">
+                        <svg class="brain-icon" viewBox="0 0 100 100">
+                            <circle cx="50" cy="50" r="40" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <path d="M30,50 Q40,30 50,50 T70,50" fill="none" stroke="currentColor" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <div class="processor-text">Analizando con IA...</div>
+                    <div class="processor-stats">
+                        <div class="processor-stat">
+                            <span class="stat-value">98%</span>
+                            <span class="stat-label">Precisión</span>
+                        </div>
+                        <div class="processor-stat">
+                            <span class="stat-value">&lt;2s</span>
+                            <span class="stat-label">Tiempo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="leads-output">
+                    <div class="classified-column cold">
+                        <div class="column-header">
+                            <span class="column-icon">❄️</span>
+                            <span class="column-title">Frío</span>
+                            <span class="column-count" id="cold-count">0</span>
+                        </div>
+                        <div class="classified-leads" id="cold-leads"></div>
+                    </div>
+
+                    <div class="classified-column warm">
+                        <div class="column-header">
+                            <span class="column-icon">🔥</span>
+                            <span class="column-title">Tibio</span>
+                            <span class="column-count" id="warm-count">0</span>
+                        </div>
+                        <div class="classified-leads" id="warm-leads"></div>
+                    </div>
+
+                    <div class="classified-column hot">
+                        <div class="column-header">
+                            <span class="column-icon">⚡</span>
+                            <span class="column-title">Caliente</span>
+                            <span class="column-count" id="hot-count">0</span>
+                        </div>
+                        <div class="classified-leads" id="hot-leads"></div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="ml-features">
+                <div class="ml-feature">
+                    <h4>Scoring Automático</h4>
+                    <p>Asigna puntuación de 0-100 a cada lead</p>
+                </div>
+                <div class="ml-feature">
+                    <h4>Clasificación en Tiempo Real</h4>
+                    <p>Analiza y clasifica al instante</p>
+                </div>
+                <div class="ml-feature">
+                    <h4>Aprendizaje Continuo</h4>
+                    <p>Mejora con los datos de tu negocio</p>
+                </div>
+                <div class="ml-feature">
+                    <h4>Priorización Inteligente</h4>
+                    <p>Tu equipo enfoca en mejores oportunidades</p>
+                </div>
+            </div>
+
+            <button class="btn-demo" id="restart-ml">Ver Clasificación Nuevamente</button>
+        </div>
+    </section>
+
+    <!-- Bot Agendando Cita Demo -->
+    <section id="scheduling-demo" class="section scheduling-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Agendamiento Inteligente</span>
+                <h2 class="section-title">Bot Agenda Reuniones Automáticamente</h2>
+                <p class="section-description">
+                    El bot agenda citas directamente en la conversación de WhatsApp<br>
+                    y las registra automáticamente en tu calendario
+                </p>
+            </div>
+            
+            <div class="scheduling-demo-container">
+                <div class="scheduling-phone">
+                    <div class="phone-mockup">
+                        <div class="phone-screen">
+                            <div class="whatsapp-header">
+                                <div class="back-arrow">←</div>
+                                <div class="contact-info">
+                                    <div class="contact-name">GF Solutions Bot</div>
+                                    <div class="contact-status">en línea</div>
+                                </div>
+                            </div>
+                            <div class="chat-container" id="scheduling-chat">
+                                <!-- Conversación de agendamiento -->
+                            </div>
+                        </div>
+                        <div class="power-button"></div>
+                    </div>
+                </div>
+
+                <div class="scheduling-arrow">
+                    <div class="arrow-animated">
+                        <span class="arrow-text">Se registra automáticamente</span>
+                        <span class="arrow-symbol">→</span>
+                    </div>
+                </div>
+
+                <div class="scheduling-calendar">
+                    <div class="calendar-widget">
+                        <div class="calendar-widget-header">
+                            <h4>📅 Calendario del Equipo</h4>
+                            <span class="calendar-date">Enero 2026</span>
+                        </div>
+                        <div class="calendar-week">
+                            <div class="day-column">
+                                <div class="day-name">Lun 27</div>
+                                <div class="time-slots" id="schedule-slots-mon"></div>
+                            </div>
+                            <div class="day-column">
+                                <div class="day-name">Mar 28</div>
+                                <div class="time-slots" id="schedule-slots-tue"></div>
+                            </div>
+                            <div class="day-column">
+                                <div class="day-name">Mié 29</div>
+                                <div class="time-slots" id="schedule-slots-wed"></div>
+                            </div>
+                            <div class="day-column active">
+                                <div class="day-name">Jue 30</div>
+                                <div class="time-slots" id="schedule-slots-thu"></div>
+                            </div>
+                            <div class="day-column">
+                                <div class="day-name">Vie 31</div>
+                                <div class="time-slots" id="schedule-slots-fri"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="scheduling-benefits">
+                <div class="benefit-card">
+                    <div class="benefit-icon">⚡</div>
+                    <h4>Sin Fricción</h4>
+                    <p>Cliente no sale de WhatsApp</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🤖</div>
+                    <h4>100% Automático</h4>
+                    <p>Sin intervención humana</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📧</div>
+                    <h4>Recordatorios</h4>
+                    <p>Email automático 24h antes</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">🔄</div>
+                    <h4>Sincronización</h4>
+                    <p>Actualiza calendario al instante</p>
+                </div>
+            </div>
+
+            <button class="btn-demo" id="restart-scheduling">Ver Agendamiento Nuevamente</button>
+        </div>
+    </section>
+
+    <!-- Bot Learning Demo -->
+    <section id="learning-demo" class="section learning-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Inteligencia Artificial</span>
+                <h2 class="section-title">El Bot Aprende de Cada Interacción</h2>
+                <p class="section-description">
+                    Sistema de Machine Learning que mejora automáticamente<br>
+                    analizando conversaciones exitosas y patrones de tu negocio
+                </p>
+            </div>
+
+            <div class="learning-visualization">
+                <div class="learning-stats">
+                    <div class="learning-stat">
+                        <div class="stat-circle">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e5e5" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle-fill" stroke="#2ECC71" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" id="accuracy-circle"/>
+                            </svg>
+                            <div class="stat-value" id="accuracy-value">0%</div>
+                        </div>
+                        <div class="stat-label">Precisión del Bot</div>
+                    </div>
+                    <div class="learning-stat">
+                        <div class="stat-circle">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e5e5" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle-fill" stroke="#3498DB" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" id="interactions-circle"/>
+                            </svg>
+                            <div class="stat-value" id="interactions-value">0</div>
+                        </div>
+                        <div class="stat-label">Interacciones Analizadas</div>
+                    </div>
+                    <div class="learning-stat">
+                        <div class="stat-circle">
+                            <svg class="progress-ring" width="120" height="120">
+                                <circle class="progress-ring-circle" stroke="#e5e5e5" stroke-width="8" fill="transparent" r="52" cx="60" cy="60"/>
+                                <circle class="progress-ring-circle-fill" stroke="#F39C12" stroke-width="8" fill="transparent" r="52" cx="60" cy="60" id="improvement-circle"/>
+                            </svg>
+                            <div class="stat-value" id="improvement-value">+0%</div>
+                        </div>
+                        <div class="stat-label">Mejora vs Semana 1</div>
+                    </div>
+                </div>
+
+                <div class="learning-process">
+                    <h3>Proceso de Aprendizaje en Tiempo Real</h3>
+                    <div class="process-steps" id="learning-steps">
+                        <!-- Se llenarán dinámicamente -->
+                    </div>
+                </div>
+
+                <div class="learning-examples">
+                    <div class="example-column">
+                        <h4>❌ Antes (Semana 1)</h4>
+                        <div class="example-chat">
+                            <div class="example-message user">Hola, info</div>
+                            <div class="example-message bot error">
+                                <span class="message-text">Lo siento, no entendí tu mensaje</span>
+                                <span class="message-meta">Respuesta genérica</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="learning-arrow-center">
+                        <div class="learning-icon">🧠</div>
+                        <div class="learning-text">El bot aprende</div>
+                    </div>
+
+                    <div class="example-column">
+                        <h4>✅ Después (Semana 4)</h4>
+                        <div class="example-chat">
+                            <div class="example-message user">Hola, info</div>
+                            <div class="example-message bot success">
+                                <span class="message-text">¡Hola! Te comparto información sobre nuestro CRM con IA. ¿Te interesa conocer precios o funcionalidades?</span>
+                                <span class="message-meta">Respuesta contextual</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="learning-how">
+                <h3>¿Cómo Aprende el Bot?</h3>
+                <div class="learning-how-grid">
+                    <div class="how-card">
+                        <div class="how-number">1</div>
+                        <h4>Analiza Conversaciones</h4>
+                        <p>Estudia todas las interacciones exitosas de tu equipo</p>
+                    </div>
+                    <div class="how-card">
+                        <div class="how-number">2</div>
+                        <h4>Identifica Patrones</h4>
+                        <p>Detecta qué frases generan más conversiones</p>
+                    </div>
+                    <div class="how-card">
+                        <div class="how-number">3</div>
+                        <h4>Ajusta Respuestas</h4>
+                        <p>Mejora automáticamente sus respuestas</p>
+                    </div>
+                    <div class="how-card">
+                        <div class="how-number">4</div>
+                        <h4>Se Adapta a Tu Negocio</h4>
+                        <p>Aprende el vocabulario específico de tu industria</p>
+                    </div>
+                </div>
+            </div>
+
+            <button class="btn-demo" id="restart-learning">Ver Aprendizaje Nuevamente</button>
+        </div>
+    </section>
+
+    <!-- CRM Dashboard Demo -->
+    <section id="crm-demo" class="section crm-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Módulo 3</span>
+                <h2 class="section-title">Dashboard CRM Multi-usuario</h2>
+                <p class="section-description">
+                    Panel de control profesional accesible desde cualquier dispositivo<br>
+                    Soporte para 5-10 usuarios simultáneos
+                </p>
+            </div>
+
+            <div class="crm-preview">
+                <div class="crm-sidebar">
+                    <div class="crm-logo">GF CRM</div>
+                    <nav class="crm-nav">
+                        <a href="#" class="crm-nav-item active">
+                            <span class="nav-icon">📊</span>
+                            <span>Dashboard</span>
+                        </a>
+                        <a href="#" class="crm-nav-item">
+                            <span class="nav-icon">👥</span>
+                            <span>Leads</span>
+                        </a>
+                        <a href="#" class="crm-nav-item">
+                            <span class="nav-icon">💬</span>
+                            <span>Conversaciones</span>
+                        </a>
+                        <a href="#" class="crm-nav-item">
+                            <span class="nav-icon">📅</span>
+                            <span>Agenda</span>
+                        </a>
+                        <a href="#" class="crm-nav-item">
+                            <span class="nav-icon">📈</span>
+                            <span>Reportes</span>
+                        </a>
+                    </nav>
+                    <div class="online-users">
+                        <div class="users-title">Usuarios en línea</div>
+                        <div class="user-avatar">JG</div>
+                        <div class="user-avatar">DF</div>
+                        <div class="user-avatar">MR</div>
+                    </div>
+                </div>
+
+                <div class="crm-main">
+                    <div class="crm-header">
+                        <h3>Dashboard Principal</h3>
+                        <div class="time-selector">
+                            <button class="time-btn active">Hoy</button>
+                            <button class="time-btn">Semana</button>
+                            <button class="time-btn">Mes</button>
+                        </div>
+                    </div>
+
+                    <div class="crm-stats">
+                        <div class="crm-stat-card">
+                            <div class="stat-icon">👥</div>
+                            <div class="stat-info">
+                                <div class="stat-value" data-target="247">0</div>
+                                <div class="stat-title">Leads Totales</div>
+                                <div class="stat-change positive">+12% vs ayer</div>
+                            </div>
+                        </div>
+                        <div class="crm-stat-card">
+                            <div class="stat-icon">⚡</div>
+                            <div class="stat-info">
+                                <div class="stat-value" data-target="89">0</div>
+                                <div class="stat-title">Leads Calientes</div>
+                                <div class="stat-change positive">+23% vs ayer</div>
+                            </div>
+                        </div>
+                        <div class="crm-stat-card">
+                            <div class="stat-icon">💰</div>
+                            <div class="stat-info">
+                                <div class="stat-value" data-target="34">0</div>
+                                <div class="stat-title">Conversiones</div>
+                                <div class="stat-change positive">+8% vs ayer</div>
+                            </div>
+                        </div>
+                        <div class="crm-stat-card">
+                            <div class="stat-icon">📊</div>
+                            <div class="stat-info">
+                                <div class="stat-value" data-target="38">0</div>
+                                <div class="stat-title">% Conversión</div>
+                                <div class="stat-change positive">+5% vs ayer</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="crm-charts">
+                        <div class="chart-card">
+                            <h4>Conversiones por Día</h4>
+                            <canvas id="conversionChart"></canvas>
+                        </div>
+                        <div class="chart-card">
+                            <h4>Distribución de Leads</h4>
+                            <canvas id="leadDistribution"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="recent-leads">
+                        <h4>Últimos Leads</h4>
+                        <table class="leads-table">
+                            <thead>
+                                <tr>
+                                    <th>Nombre</th>
+                                    <th>Clasificación</th>
+                                    <th>Origen</th>
+                                    <th>Hora</th>
+                                    <th>Acciones</th>
+                                </tr>
+                            </thead>
+                            <tbody id="leads-table-body">
+                                <!-- Se llenará dinámicamente -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <div class="crm-features-grid">
+                <div class="feature-box">
+                    <div class="feature-icon-large">📱</div>
+                    <h4>Diseño Responsive</h4>
+                    <p>Funciona perfecto en computadora, tablet y celular</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon-large">🔐</div>
+                    <h4>Roles y Permisos</h4>
+                    <p>Diferentes niveles de acceso para tu equipo</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon-large">⚡</div>
+                    <h4>Tiempo Real</h4>
+                    <p>Actualizaciones instantáneas sin recargar</p>
+                </div>
+                <div class="feature-box">
+                    <div class="feature-icon-large">📚</div>
+                    <h4>Historial Completo</h4>
+                    <p>Accede a todas las interacciones con cada cliente</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Landing Page + Agenda Demo -->
+    <section id="landing-demo" class="section landing-section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Módulo 4</span>
+                <h2 class="section-title">Landing Page + Sistema de Agenda</h2>
+                <p class="section-description">
+                    Página de captación integrada al CRM con calendario automático<br>
+                    y recordatorios por email
+                </p>
+            </div>
+
+            <div class="landing-demo-grid">
+                <div class="landing-preview">
+                    <div class="landing-mockup">
+                        <div class="landing-header">
+                            <div class="landing-logo">Tu Empresa</div>
+                        </div>
+                        <div class="landing-hero">
+                            <h3>Transforma tu Negocio con IA</h3>
+                            <p>Solicita una demostración gratuita</p>
+                        </div>
+                        <form class="landing-form" id="landing-form">
+                            <input type="text" placeholder="Nombre completo" required>
+                            <input type="email" placeholder="Email" required>
+                            <input type="tel" placeholder="Teléfono" required>
+                            <input type="text" placeholder="Empresa" required>
+                            <button type="submit" class="form-submit">Solicitar Demo</button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="arrow-connector">
+                    <div class="arrow-line"></div>
+                    <div class="arrow-text">Integración Automática</div>
+                    <div class="arrow-head">→</div>
+                </div>
+
+                <div class="calendar-preview">
+                    <div class="calendar-mockup">
+                        <div class="calendar-header">
+                            <h4>Agendar Reunión</h4>
+                        </div>
+                        <div class="calendar-grid" id="calendar-grid">
+                            <!-- Se generará dinámicamente -->
+                        </div>
+                        <div class="selected-time" id="selected-time">
+                            Selecciona fecha y hora
+                        </div>
+                        <button class="calendar-confirm" id="confirm-meeting">
+                            Confirmar Reunión
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="landing-features">
+                <div class="landing-feature">
+                    <span class="feature-number">1</span>
+                    <div class="feature-content">
+                        <h4>Lead llena formulario</h4>
+                        <p>Visitante ingresa sus datos en tu landing page</p>
+                    </div>
+                </div>
+                <div class="landing-feature">
+                    <span class="feature-number">2</span>
+                    <div class="feature-content">
+                        <h4>Aparece en CRM</h4>
+                        <p>Lead se registra automáticamente en el sistema</p>
+                    </div>
+                </div>
+                <div class="landing-feature">
+                    <span class="feature-number">3</span>
+                    <div class="feature-content">
+                        <h4>Agenda cita</h4>
+                        <p>Cliente selecciona fecha y hora disponible</p>
+                    </div>
+                </div>
+                <div class="landing-feature">
+                    <span class="feature-number">4</span>
+                    <div class="feature-content">
+                        <h4>Recordatorio automático</h4>
+                        <p>Email de confirmación y recordatorio 24h antes</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Alcance del Servicio -->
+    <section id="modules" class="section modules-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Alcance Completo del Servicio</h2>
+                <p class="section-description">Todo lo que incluye tu inversión</p>
+            </div>
+
+            <div class="modules-grid">
+                <div class="module-card">
+                    <div class="module-number">1</div>
+                    <h3>Bot de WhatsApp Inteligente</h3>
+                    <p>Sistema automatizado de atención inicial que recibe mensajes, identifica intención y responde contextualmente</p>
+                    <ul class="module-checklist">
+                        <li>✓ Respuestas automáticas</li>
+                        <li>✓ Detección de intención</li>
+                        <li>✓ Derivación inteligente</li>
+                        <li>✓ Registro de conversaciones</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <div class="module-number">2</div>
+                    <h3>Motor de Segmentación con ML</h3>
+                    <p>Algoritmo de IA que clasifica automáticamente cada lead según probabilidad de compra y aprende continuamente</p>
+                    <ul class="module-checklist">
+                        <li>✓ Scoring automático</li>
+                        <li>✓ Clasificación en tiempo real</li>
+                        <li>✓ Aprendizaje continuo</li>
+                        <li>✓ Priorización de leads</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <div class="module-number">3</div>
+                    <h3>CRM Web Responsive Multi-usuario</h3>
+                    <p>Panel profesional accesible desde cualquier dispositivo. Dashboard centralizado para 5-10 usuarios simultáneos</p>
+                    <ul class="module-checklist">
+                        <li>✓ Diseño responsive</li>
+                        <li>✓ Roles y permisos</li>
+                        <li>✓ Dashboard en tiempo real</li>
+                        <li>✓ Historial completo</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <div class="module-number">4</div>
+                    <h3>Landing Page + Sistema de Agenda</h3>
+                    <p>Página de captación integrada al CRM con calendario interno y recordatorios automáticos por email</p>
+                    <ul class="module-checklist">
+                        <li>✓ Formularios de captación</li>
+                        <li>✓ Calendario de citas</li>
+                        <li>✓ Recordatorios por email</li>
+                        <li>✓ Integración automática</li>
+                    </ul>
+                </div>
+
+                <div class="module-card">
+                    <div class="module-number">5</div>
+                    <h3>Análisis y Configuración del Negocio</h3>
+                    <p>Estudio detallado de tu modelo de negocio para configurar respuestas del bot y automatizaciones específicas</p>
+                    <ul class="module-checklist">
+                        <li>✓ Levantamiento de requerimientos</li>
+                        <li>✓ Configuración personalizada</li>
+                        <li>✓ Pruebas con datos reales</li>
+                        <li>✓ Capacitación al equipo</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="section pricing-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Inversión</h2>
+                <p class="section-description">Plan de pago flexible y transparente</p>
+            </div>
+
+            <div class="pricing-container">
+                <div class="pricing-main">
+                    <div class="pricing-badge">Paquete Completo</div>
+                    <div class="pricing-amount">
+                        <span class="currency">$</span>
+                        <span class="amount">1,400</span>
+                        <span class="period">USD</span>
+                    </div>
+                    <p class="pricing-description">
+                        Incluye todos los módulos descritos:<br>
+                        Bot WhatsApp + ML + CRM Multi-usuario +<br>
+                        Landing Page + Agenda + Configuración
+                    </p>
+                    
+                    <div class="payment-plan">
+                        <h4>Forma de Pago</h4>
+                        <div class="payment-steps">
+                            <div class="payment-step">
+                                <div class="step-info">
+                                    <div class="step-number">50%</div>
+                                    <div class="step-details">
+                                        <div class="step-title">Primer Pago</div>
+                                        <div class="step-amount">$700 USD</div>
+                                        <div class="step-when">Al aprobar e iniciar proyecto</div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="payment-divider"></div>
+                            <div class="payment-step">
+                                <div class="step-info">
+                                    <div class="step-number">50%</div>
+                                    <div class="step-details">
+                                        <div class="step-title">Segundo Pago</div>
+                                        <div class="step-amount">$700 USD</div>
+                                        <div class="step-when">Al entregar sistema aprobado</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="delivery-time">
+                        <div class="time-icon">⏱️</div>
+                        <div class="time-info">
+                            <strong>Tiempo de Entrega:</strong>
+                            <span>8 a 10 semanas desde la aprobación</span>
+                        </div>
+                    </div>
+
+                    <div class="payment-methods">
+                        <p>Métodos de pago aceptados:</p>
+                        <div class="methods">
+                            <span>💳 Transferencia bancaria</span>
+                            <span>🏦 Depósito</span>
+                            <span>💵 Efectivo</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="pricing-extras">
+                    <h4>Servicios Adicionales (Opcionales)</h4>
+                    <div class="extra-service">
+                        <div class="extra-info">
+                            <h5>Giros de Negocio Adicionales</h5>
+                            <p>Actualización por cada negocio extra</p>
+                        </div>
+                        <div class="extra-price">$500</div>
+                    </div>
+                    <div class="extra-service">
+                        <div class="extra-info">
+                            <h5>Soporte y Mantenimiento Mensual</h5>
+                            <p>Actualizaciones, soporte técnico y respaldos</p>
+                        </div>
+                        <div class="extra-price">$60/mes</div>
+                    </div>
+                </div>
+
+                <div class="pricing-warning">
+                    <div class="warning-icon">⚠️</div>
+                    <div class="warning-content">
+                        <h4>Costos NO Incluidos</h4>
+                        <p>Los siguientes costos son responsabilidad del cliente:</p>
+                        <ul>
+                            <li>• Hosting / Servidor (~$10-30/mes)</li>
+                            <li>• Dominio web (~$12-15/año)</li>
+                            <li>• APIs de terceros (WhatsApp Business API, OpenAI, etc.)</li>
+                            <li>• Certificado SSL si el hosting no lo incluye (~$10-50/año)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="cta-section">
+                <button class="btn-primary-large" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">
+                    Solicitar Cotización Formal
+                </button>
+                <p class="cta-note">Cotización válida por 30 días</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Contacto</h2>
+                <p class="section-description">Estamos listos para iniciar tu proyecto</p>
+            </div>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-avatar">JG</div>
+                    <h3>Jose Gallardo</h3>
+                    <div class="contact-details">
+                        <a href="tel:+593983539478" class="contact-link">
+                            <span class="contact-icon">📱</span>
+                            +593 98 353 9478
+                        </a>
+                        <a href="/cdn-cgi/l/email-protection#96fcf7fbe6f7f3eea7a4d6f1fbf7fffab8f5f9fb" class="contact-link">
+                            <span class="contact-icon">✉️</span>
+                            <span class="__cf_email__" data-cfemail="4a202b273a2b2f327b780a2d272b232664292527">[email&#160;protected]</span>
+                        </a>
+                        <a href="https://wa.me/593983539478" target="_blank" class="contact-whatsapp">
+                            Contactar por WhatsApp
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-avatar">DF</div>
+                    <h3>Dany Fernandez</h3>
+                    <div class="contact-details">
+                        <a href="tel:+593987973857" class="contact-link">
+                            <span class="contact-icon">📱</span>
+                            +593 98 797 3857
+                        </a>
+                        <a href="/cdn-cgi/l/email-protection#a9cdc8c7d0c3c6ccc59a9d9ce9cec4c8c0c587cac6c4" class="contact-link">
+                            <span class="contact-icon">✉️</span>
+                            <span class="__cf_email__" data-cfemail="2145404f584b4e444d12151461464c40484d0f424e4c">[email&#160;protected]</span>
+                        </a>
+                        <a href="https://wa.me/593987973857" target="_blank" class="contact-whatsapp">
+                            Contactar por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="location-info">
+                <div class="location-icon">📍</div>
+                <div class="location-text">
+                    <strong>Ubicación:</strong> Quito, Ecuador
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h3>GF Solutions</h3>
+                    <p>Desarrollo de Software a Medida</p>
+                </div>
+               
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 GF Solutions. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
